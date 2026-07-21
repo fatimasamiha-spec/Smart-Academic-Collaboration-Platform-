@@ -1,0 +1,1 @@
+console.log("Smart Academic Collaboration Platform Loaded Successfully");
