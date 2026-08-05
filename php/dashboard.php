@@ -46,36 +46,100 @@ if (!isset($_SESSION["student_name"])) {
 
         <div class="dashboard-grid">
 
+            <!-- Study Materials -->
             <a href="../study_materials.php" class="dashboard-card">
-                📚<br><br>Study Materials
+
+                📚<br><br>
+                Study Materials
+
             </a>
 
+            <!-- Upload Books -->
+            <a href="../resource_share.php" class="dashboard-card">
+
+                📤<br><br>
+                Upload Books
+
+            </a>
+
+            <!-- Book Library -->
+            <a href="../resources.php" class="dashboard-card">
+
+                📖<br><br>
+                Book Library
+
+            </a>
+
+            <!-- Book Requests -->
+            <a href="../book_requests.php" class="dashboard-card">
+
+                📚<br><br>
+                Book Requests
+
+            </a>
+
+            <!-- Project Teams -->
             <a href="../project_teams.php" class="dashboard-card">
-                👥<br><br>Project Teams
+
+                👥<br><br>
+                Project Teams
+
             </a>
 
+            <!-- Study Sessions -->
             <a href="../study_sessions.php" class="dashboard-card">
-                📅<br><br>Study Sessions
+
+                📅<br><br>
+                Study Sessions
+
             </a>
 
+            <!-- Assignment Tracker -->
+            <a href="../assignment_tracker.php" class="dashboard-card">
+
+                📝<br><br>
+                Assignment Tracker
+
+            </a>
+
+            <!-- Discussion Forum -->
+            <a href="../discussion_forum.php" class="dashboard-card">
+
+                💬<br><br>
+                Discussion Forum
+
+            </a>
+
+            <!-- Peer Tutoring -->
+            <a href="../peer_tutoring.php" class="dashboard-card">
+
+                🎓<br><br>
+                Peer Tutoring
+
+            </a>
+
+            <!-- My Profile -->
             <a href="../profile.php" class="dashboard-card">
-                👤<br><br>My Profile
+
+                👤<br><br>
+                My Profile
+
             </a>
 
-            <a href="../upload_notes.php" class="dashboard-card">
-                📂<br><br>Upload Notes
-            </a>
-
-            <a href="../download_notes.php" class="dashboard-card">
-                📥<br><br>Download Notes
-            </a>
-
+            <!-- Notifications -->
             <a href="../notifications.php" class="dashboard-card">
-                🔔<br><br>Notifications
+
+                🔔<br><br>
+                Notifications
+
             </a>
 
+            <!-- Settings -->
             <a href="../settings.php" class="dashboard-card">
-                ⚙️<br><br>Settings
+
+                ⚙️<br><br>
+                Settings
+
             </a>
 
         </div>
